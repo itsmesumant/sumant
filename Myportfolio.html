@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <style>
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    line-height:1.6;
+}
+
+/* Navbar */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#111;
+    color:white;
+    padding:15px 40px;
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00adb5;
+}
+
+/* Home */
+.home{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:60px 20px;
+    background:linear-gradient(135deg,#00adb5,#393e46);
+    color:white;
+    flex-wrap:wrap;
+}
+
+.home img{
+    width:250px;
+    border-radius:50%;
+    margin-top:20px;
+}
+
+.home span{
+    color:yellow;
+}
+
+.home button{
+    margin-top:15px;
+    padding:10px 20px;
+    border:none;
+    background:black;
+    color:white;
+    cursor:pointer;
+}
+
+/* Sections */
+section{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.about{
+    background:#f4f4f4;
+}
+
+/* Skills */
+.skill-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.skill{
+    background:#00adb5;
+    color:white;
+    padding:15px 25px;
+    margin:10px;
+    border-radius:8px;
+    transition:0.3s;
+}
+
+.skill:hover{
+    background:#222;
+    transform:scale(1.1);
+}
+
+/* Contact */
+.contact form{
+    max-width:350px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+}
+
+.contact input,
+.contact textarea{
+    margin:8px 0;
+    padding:10px;
+    border:1px solid #ccc;
+}
+
+.contact button{
+    background:#00adb5;
+    color:white;
+    border:none;
+    padding:10px;
+    cursor:pointer;
+}
+
+/* Footer */
+footer{
+    background:#111;
+    color:white;
+    padding:15px;
+    text-align:center;
+}
+
+/* 📱 Responsive (Mobile) */
+@media(max-width:768px){
+    header{
+        flex-direction:column;
+    }
+
+    nav{
+        margin-top:10px;
+    }
+
+    .home{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .home img{
+        width:180px;
+    }
+}
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+    <h1 class="logo">Sumant</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Home Section -->
+<section id="home" class="home">
+    <div class="home-text">
+        <h2>Hello, I'm <span>Sumant Sah</span></h2>
+        <p>A Beginner Web Developer</p>
+        <button>Download CV</button>
+    </div>
+    <img src="sumantsahh.png" alt="Profile Photo">
+</section>
+
+<!-- About -->
+<section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+        I am a student learning web development using HTML and CSS.
+        I enjoy creating responsive and user friendly websites.
+    </p>
+</section>
+
+<!-- Skills -->
+<section id="skills" class="skills">
+    <h2>My Skills</h2>
+    <div class="skill-container">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Sumant Sah | Portfolio</p>
+</footer>
+
+</body>
+</html>
